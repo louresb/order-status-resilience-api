@@ -1,3 +1,5 @@
+<!-- readme-language: en-US -->
+
 # Order Status Resilience API
 
 [![.NET Build](https://github.com/louresb/order-status-resilience-api/actions/workflows/dotnet-build.yml/badge.svg)](https://github.com/louresb/order-status-resilience-api/actions/workflows/dotnet-build.yml)
